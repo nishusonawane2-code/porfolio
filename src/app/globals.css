@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import 'remixicon/fonts/remixicon.css';
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+
+body {
+  background:#0D0F12;
+  /* color:whitesmoke; */
+  overflow-x: hidden;
+  font-family: "Quicksand", sans-serif;
+  /* scrollbar-width: none; */
+  /* -ms-overflow-style: none */
+}
+
+body::-webkit-scrollbar{
+  display: none;
+}
